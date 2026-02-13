@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV | Guido Junior Cervera Perez</title>
+
+<style>
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    animation: fadeIn 1.2s ease;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg,#020617,#0f172a);
+    color: #fff;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.header h3 {
+    margin: 8px 0 0;
+    font-weight: normal;
+    color: #94a3b8;
+}
+
+/* GRID */
+.main {
+    display: grid;
+    grid-template-columns: 35% 65%;
+}
+
+/* LEFT */
+.left {
+    background: #111827;
+    color: #fff;
+    padding: 30px;
+}
+
+.left h2 {
+    color: #38bdf8;
+    border-bottom: 1px solid #38bdf8;
+    padding-bottom: 6px;
+    margin-top: 25px;
+}
+
+.left p, .left li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.left ul {
+    padding-left: 18px;
+}
+
+.gif {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.gif img {
+    max-width: 220px;
+    border-radius: 10px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* RIGHT */
+.right {
+    padding: 35px;
+}
+
+.right h2 {
+    color: #0ea5e9;
+    border-bottom: 2px solid #0ea5e9;
+    padding-bottom: 6px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #f1f5f9;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 15px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.cargo {
+    font-weight: bold;
+}
+
+.empresa {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <img src="Mi foto.png" alt="Foto Guido Junior">
+        <div>
+            <h1>Guido Junior Cervera Perez</h1>
+            <h3>Técnico en Desarrollo de Sistemas de Información</h3>
+        </div>
+    </div>
+
+    <div class="main">
+
+        <!-- LEFT -->
+        <div class="left">
+            <h2>Contacto</h2>
+            <p>📄 DNI: 7237579</p>
+            <p>📍 Callao – Perú</p>
+            <p>📞 945 671 509</p>
+            <p>📧 juniorcervera13@gmail.com</p>
+
+            <div class="gif">
+                <img src="https://media.tenor.com/zn8iyusePtgAAAAM/joy.gif">
+            </div>
+
+            <h2>Conocimientos</h2>
+            <ul>
+                <li>Java (Básico)</li>
+                <li>HTML & CSS</li>
+                <li>SQL Server</li>
+                <li>Visual Studio / VS Code</li>
+                <li>Soporte Técnico</li>
+            </ul>
+
+            <h2>SCRUM</h2>
+            <ul>
+                <li>Sprint Planning</li>
+                <li>Daily Scrum</li>
+                <li>Backlog</li>
+                <li>Trabajo colaborativo</li>
+            </ul>
+
+            <h2>Idiomas</h2>
+            <ul>
+                <li>Español</li>
+                <li>Inglés Básico</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+            <h2>Perfil Profesional</h2>
+            <div class="card">
+                Técnico en Desarrollo de Sistemas de Información con conocimientos básicos en programación, 
+                bases de datos y herramientas de desarrollo. Persona proactiva, responsable y organizada, 
+                con facilidad para el trabajo en equipo y aprendizaje continuo. Interesado en iniciar mi desarrollo profesional en el área de Sistemas, 
+                Soporte TI o Programación Junior
+            </div>
+
+            <h2>Experiencia Laboral</h2>
+
+            <div class="card">
+                <p class="cargo">Asistente de Mantenimiento</p>
+                <p class="empresa">Azucarera Pomalca (2022 – 2025)</p>
+                <ul>
+                    <li>Inspección de equipos industriales.</li>
+                    <li>Registro de observaciones.</li>
+                    <li>Orden y limpieza de áreas.</li>
+                    <li>Cumplimiento de normas de seguridad.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <p class="cargo">Atención al Cliente</p>
+                <p class="empresa">Konecta (2023)</p>
+                <ul>
+                    <li>Atención y orientación al cliente.</li>
+                    <li>Registro y solución de incidencias.</li>
+                    <li>Cumplimiento de objetivos.</li>
+                </ul>
+            </div>
+
+            <h2>Educación</h2>
+            <div class="card">
+                <ul>
+                    <li><strong>Desarrollo de Sistemas de Información</strong> – IDAT (2021–2023)</li>
+                    <li>Secundaria – I.E Octavio Campos Otoleas</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        CV Web Profesional JUNIOR
+    </div>
+
+</div>
+
+</body>
+</html>
